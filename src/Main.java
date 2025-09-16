@@ -12,6 +12,10 @@ public class Main {
         int valC = 17;
         int valD = 19;
 
+        double valADbl = 8423.8523;
+        double valBDbl = 18.36;
+        double valCDbl = 17.34;
+        double valDDbl = 19.;
 
         int sum = 0;
         int product = 0;
