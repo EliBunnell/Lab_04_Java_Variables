@@ -2,8 +2,7 @@ import jdk.jfr.ValueDescriptor;
 
 public class Main {
 
-    public static void main(String[] args)
-    {
+    public static void main(String[] args) {
         String name = "Eli";
         int age = 18;
         double salary = 1000000.99;
@@ -12,7 +11,6 @@ public class Main {
         int valB = 18;
         int valC = 17;
         int valD = 19;
-
 
 
         int sum = 0;
@@ -26,8 +24,6 @@ public class Main {
         double quotientDbl = 0.0;
         double differenceDbl = 0.0;
         double modulusDbl = 0.0;
-
-
 
 
         sum = valA + valB;
@@ -44,7 +40,7 @@ public class Main {
 
         difference = valA - valB;
         System.out.println("difference of " + valA + " and " + valB + " is " + difference);
-
+    }
 
 
     }
